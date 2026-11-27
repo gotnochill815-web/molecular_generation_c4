@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+*.bak
+*.backup*
+backups/
+outputs/
+logs/
+models/
+.env
+.env.*
+*.key
+*.pem
