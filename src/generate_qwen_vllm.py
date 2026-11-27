@@ -147,8 +147,8 @@ def prepare_prompt(tokenizer, job):
         tokenize=True,
         return_dict=True,
         add_generation_prompt=True,
-        enable_thinking=ENABLE_THINKING,
-        preserve_thinking=PRESERVE_THINKING,
+        enable_thinking=False,
+        
     )
 
     prompt_token_ids = encoded["input_ids"]
