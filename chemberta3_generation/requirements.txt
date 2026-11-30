@@ -1,0 +1,8 @@
+torch
+transformers
+tokenizers
+huggingface_hub
+accelerate
+rdkit
+requests
+numpy
