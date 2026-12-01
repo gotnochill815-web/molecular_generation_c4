@@ -1,0 +1,25 @@
+{
+  "project": "qwen_icl_molecular_generation",
+  "experiment_name": "unconditional",
+  "seed": 42,
+  "model": {
+    "model_id": "/home/intern1/CFG_test/qwen_icl_molecular_generation/models/Qwen3.8-27B",
+    "trust_remote_code": true,
+    "dtype": "bfloat16",
+    "device_map": "auto",
+    "local_files_only": true,
+    "auto_model_class": "AutoModelForImageTextToText"
+  },
+  "generation": {
+    "num_generations": 10000,
+    "temperature": 1.0,
+    "top_p": 0.95,
+    "max_new_tokens": 128,
+    "do_sample": true,
+    "repetition_penalty": 1.0
+  },
+  "paths": {
+    "pilot_output": "outputs/raw/unconditional_pilot_100.jsonl",
+    "generation_output": "outputs/raw/unconditional_10k.jsonl"
+  }
+}
