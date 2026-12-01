@@ -1,4 +1,10 @@
+import os
+import os
 from pathlib import Path
+
+MODEL_NAME = "harindhar10/OLMo-7B-fsdp-Pubchem-2.5M-1epochs-eos"
+
+MODEL_NAME = "harindhar10/OLMo-7B-fsdp-Pubchem-2.5M-1epochs-eos"
 
 # ==========================================
 # PROJECT PATHS
@@ -6,8 +12,7 @@ from pathlib import Path
 
 PROJECT_DIR = Path(__file__).resolve().parent
 
-MODEL_NAME = "harindhar10/OLMo-7B-fsdp-Pubchem-2.5M-1epochs-eos"
-MODEL_PATH = Path("/home/intern1/demo/demo_model")
+MODEL_PATH = Path(os.environ.get("OLMO_MODEL_PATH", "/home/intern1/demo/demo_model"))
 
 REFERENCE_DATASET_PATH = (
     PROJECT_DIR / "data" / "guacamol_train_val.csv"
